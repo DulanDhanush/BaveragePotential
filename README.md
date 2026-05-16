@@ -77,7 +77,7 @@ Mathematical models can hallucinate impossible targets. We coded strict physical
 
 **1. Clone the Repository & Install Dependencies**
 ```bash
-git clone https://github.com/NimnaOfficial/BaveragePotential.git
+git clone (https://github.com/DulanDhanush/BaveragePotential.git)
 cd BaveragePotential
 pip install -r requirements.txt
 ```
